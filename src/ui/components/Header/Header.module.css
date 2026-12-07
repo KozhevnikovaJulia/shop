@@ -74,6 +74,33 @@
 .border {
   border-bottom: 1px solid var(--disabled);
 }
+.imgButton {
+  /* или ваш класс обёртки ImgButton */
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 36px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px; /* ровный круг/пилюля */
+  background: #e53935; /* красный */
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+  box-sizing: border-box;
+  pointer-events: none; /* клик проходит к кнопке */
+  z-index: 2;
+}
+
 @media screen and (min-width: 1600px) {
   .delimiterWrapper {
     left: 5%;

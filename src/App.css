@@ -3,16 +3,22 @@
   --primary: #ffffff;
   --disabled: #dfd9d9;
   --baground: #000000;
+  --btn: #404040;
+  --btnHover: #282828;
 
   --standartSize: 14px;
   --largeSize: 16px;
   --titleSize: 25px;
+  --bigTitleSize: 30px;
 
   --standartWeighn: 400;
   --largeWeight: 500;
+  --bigWeight: 700;
 
   --headerHeight: 60px;
   --footerHeight: 500px;
+
+  --intervalHeigt: 20px;
 }
 
 .App {

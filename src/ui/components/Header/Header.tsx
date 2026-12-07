@@ -6,6 +6,7 @@ import { PiMagnifyingGlass, PiHeart, PiHandbag, PiUser } from 'react-icons/pi';
 import { FaShopify } from 'react-icons/fa';
 import { ImgButton } from '../common/ImgButton/ImgButton';
 import { Bar } from '../Bar/Bar';
+import { useAppStore } from '../../../store/app.store';
 
 type PropsType = {
   tabsVisible?: boolean;
@@ -14,6 +15,7 @@ type PropsType = {
 export const Header = React.memo(({ tabsVisible }: PropsType) => {
   const pathName = useLocation().pathname;
   const navigate = useNavigate();
+  const { basketData } = useAppStore();
   const [isScrolled, setIsScrolled] = useState(false);
   const [barVisible, setBarVisible] = useState(false);
 
@@ -98,9 +100,12 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
                 <PiHeart size={30} className={`${s.faIcon} ${isScrolled ? s.white : ''}`} />
               </ImgButton>
 
-              <ImgButton isDisabled={false} onClick={onClickBasket}>
-                <PiHandbag size={30} className={`${s.faIcon} ${isScrolled ? s.white : ''}`} />
-              </ImgButton>
+              {pathName !== '/basket' && (
+                <ImgButton isDisabled={false} onClick={onClickBasket}>
+                  <PiHandbag size={30} className={`${s.faIcon} ${isScrolled ? s.white : ''}`} />
+                  {basketData.length > 0 && <span className={s.badge}>{basketData.length > 99 ? '99+' : basketData.length}</span>}
+                </ImgButton>
+              )}
             </div>
           </div>
         </div>
@@ -132,9 +137,12 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
                 <PiHeart size={30} className={`${s.faIcon} ${s.white}`} />
               </ImgButton>
 
-              <ImgButton isDisabled={false} onClick={onClickBasket}>
-                <PiHandbag size={30} className={`${s.faIcon} ${s.white}`} />
-              </ImgButton>
+              {pathName !== '/basket' && (
+                <ImgButton isDisabled={false} onClick={onClickBasket}>
+                  <PiHandbag size={30} className={`${s.faIcon} ${s.white}`} />
+                  {basketData.length > 0 && <span className={s.badge}>{basketData.length > 99 ? '99+' : basketData.length}</span>}
+                </ImgButton>
+              )}
             </div>
           </div>
         </div>

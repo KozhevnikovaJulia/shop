@@ -1,14 +1,18 @@
 import React from 'react';
 import s from './ProductCard.module.css';
-import { DataItemType } from '../../../../types/types';
+import { BasketType, DataItemType } from '../../../../types/types';
 import { PiHandbag } from 'react-icons/pi';
 import { ImgButton } from '../../common/ImgButton/ImgButton';
+import { useAppStore } from '../../../../store/app.store';
 
 type PropsType = {
   productObj: DataItemType;
 };
 
 export const ProductCard = React.memo(({ productObj }: PropsType) => {
+  const { basketData, setBasketData } = useAppStore();
+
+  const onClickAddBasket = () => {};
   return (
     <div className={s.wrapper}>
       <div className={s.photos}>
@@ -29,7 +33,7 @@ export const ProductCard = React.memo(({ productObj }: PropsType) => {
           })}
         </div>
 
-        <ImgButton isDisabled={false} onClick={() => {}}>
+        <ImgButton isDisabled={false} onClick={onClickAddBasket}>
           <div className={s.btnContent}>
             <PiHandbag size={30} className={s.faIcon} />
             <span className={s.faIcon}>ДОБАВИТЬ В КОРЗИНУ</span>

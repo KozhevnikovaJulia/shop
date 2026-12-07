@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
-import { DataItemType } from '../types/types';
+import { BasketType, DataItemType } from '../types/types';
 
 type AppStateType = {
   status: string;
@@ -10,6 +10,7 @@ type AppStateType = {
   category: string;
   categoryItem: string;
   catalogTab: string;
+  basketData: Array<BasketType>;
 
   setStatus: (value: string) => void;
   setError: (value: string | null) => void;
@@ -18,6 +19,7 @@ type AppStateType = {
   setCategory: (value: string) => void;
   setCategoryItem: (value: string) => void;
   setCatalogTab: (value: string) => void;
+  setBasketData: (value: Array<BasketType>) => void;
 };
 
 export const useAppStore = create<AppStateType>()(
@@ -30,6 +32,7 @@ export const useAppStore = create<AppStateType>()(
       category: '',
       categoryItem: '',
       catalogTab: '/women',
+      basketData: [],
 
       setStatus(value: string) {
         set({ status: value });
@@ -52,6 +55,9 @@ export const useAppStore = create<AppStateType>()(
       setCatalogTab(value: string) {
         set({ catalogTab: value });
       },
+      setBasketData(value: Array<BasketType>) {
+        set({ basketData: value });
+      },
     }),
 
     {
@@ -65,6 +71,7 @@ export const useAppStore = create<AppStateType>()(
         category: state.category,
         categoryItem: state.categoryItem,
         catalogTab: state.catalogTab,
+        basketData: state.basketData,
       }),
     },
   ),

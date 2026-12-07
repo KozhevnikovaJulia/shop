@@ -9,12 +9,13 @@ import { TbWashOff } from 'react-icons/tb';
 import { TbWashTumbleOff } from 'react-icons/tb';
 import { TbIroningOff } from 'react-icons/tb';
 import { TbWashDryP } from 'react-icons/tb';
-import { TbWashDrycleanOff } from 'react-icons/tb';
+import { TbWashDrycleanOff, TbCircleCheck } from 'react-icons/tb';
 import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
 import { Footer } from '../../components/Footer/Footer';
+import { BasketType } from '../../../types/types';
 
 export const ProductCardPage = React.memo(() => {
-  const { product } = useAppStore();
+  const { product, basketData, setBasketData } = useAppStore();
 
   const findCareImg = (text: string) => {
     if (text === 'Глажение запрещено') {
@@ -30,6 +31,26 @@ export const ProductCardPage = React.memo(() => {
     }
   };
 
+  const onClickAddBasket = () => {
+    if (!product) return; // нет товара — нечего добавлять
+
+    const newItem: BasketType = {
+      src: product.src,
+      price: product.price,
+      color: product.color,
+      size: product.sizeArr[0],
+      sku: product.sku,
+      name: product.name,
+      count: 1,
+      isSelect: true,
+    };
+
+    const basketDataCopy: BasketType[] = JSON.parse(JSON.stringify(basketData));
+    basketDataCopy.push(newItem);
+    setBasketData(basketDataCopy);
+  };
+
+  const isInBasket = basketData.find(i => i.sku === product?.sku);
   return (
     <div className={s.wrapper}>
       <Header />
@@ -59,13 +80,22 @@ export const ProductCardPage = React.memo(() => {
           </div>
 
           <div className={s.btn}>
-            <ImgButton isDisabled={false} onClick={() => {}}>
-              <div className={s.btnContent}>
-                <PiHandbag size={30} className={s.faIcon} />
-                <span className={s.faIcon} style={{ marginLeft: '10px' }}>
-                  ДОБАВИТЬ В КОРЗИНУ
-                </span>
-              </div>
+            <ImgButton isDisabled={false} onClick={onClickAddBasket}>
+              {isInBasket ? (
+                <div className={s.btnContent}>
+                  <TbCircleCheck size={30} className={s.faIcon} />
+                  <span className={s.faIcon} style={{ marginLeft: '10px' }}>
+                    В КОРЗИНЕ
+                  </span>
+                </div>
+              ) : (
+                <div className={s.btnContent}>
+                  <PiHandbag size={30} className={s.faIcon} />
+                  <span className={s.faIcon} style={{ marginLeft: '10px' }}>
+                    ДОБАВИТЬ В КОРЗИНУ
+                  </span>
+                </div>
+              )}
             </ImgButton>
           </div>
 

@@ -29,3 +29,13 @@ type GoodType = {
   name: string;
   sku: string;
 };
+export type BasketType = {
+  src: string;
+  price: number;
+  color: string;
+  size: string;
+  sku: string;
+  name: string;
+  count: number;
+  isSelect: boolean;
+};
