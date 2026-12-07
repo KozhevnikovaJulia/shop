@@ -1,0 +1,39 @@
+@import '../../../App.css';
+
+.breadcrumb {
+  margin-top: var(--headerHeight);
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  width: 80%;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--largeSize);
+  color: var(--disabled);
+}
+
+.link {
+  color: var(--disabled);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.separator {
+  color: var(--disabled);
+  font-size: 14px;
+  user-select: none;
+}

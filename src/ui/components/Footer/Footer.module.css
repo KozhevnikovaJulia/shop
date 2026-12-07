@@ -1,0 +1,53 @@
+@import '../../../App.css';
+
+.footer {
+  background-color: var(--baground);
+  width: 100%;
+  height: var(--footerHeigh);
+  display: flex;
+  justify-content: center;
+  z-index: 1002;
+}
+
+.footerContent {
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: start;
+}
+.linksBlock {
+  display: flex;
+  flex-direction: column;
+}
+.titleLink {
+  color: var(--primary);
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.link {
+  color: var(--disabled);
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+.link:hover {
+  color: var(--primary);
+  cursor: pointer;
+}
+.footerIcons {
+  display: flex;
+  flex-direction: row;
+  cursor: pointer;
+}
+.footerIcon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid var(--disabled);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon {
+  color: var(--disabled);
+}

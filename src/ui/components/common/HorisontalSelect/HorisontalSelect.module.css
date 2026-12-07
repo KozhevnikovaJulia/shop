@@ -1,0 +1,52 @@
+@import '../../../../App.css';
+
+.horizontalSelect {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+  user-select: none;
+}
+
+.horizontalSelectContainer {
+  flex: 1;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.horizontalSelect_Container::-webkit-scrollbar {
+  display: none;
+}
+
+.horizontalSelectList {
+  display: flex;
+  gap: 8px;
+  padding: 8px 4px;
+  white-space: nowrap;
+  min-width: max-content;
+}
+
+.horizontalSelectItem {
+  padding: 0px 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: var(--disabled);
+  flex-shrink: 0;
+}
+
+.horizontalSelectItem:hover {
+  cursor: pointer;
+}
+
+.horizontalSelectItemSelected {
+  color: var(--baground);
+  font-weight: var(--largeWeight);
+}
+.faIcon {
+  color: var(--disabled);
+  cursor: pointer;
+}

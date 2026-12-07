@@ -1,0 +1,24 @@
+@import '../../../../App.css';
+
+.audienceAccordionDetails {
+  background-color: white;
+  position: absolute;
+  top: 61px;
+  z-index: 1000;
+}
+
+.accordionHead {
+  width: 400px;
+  height: 60px;
+  background-color: var(--primary);
+  border-bottom: 1px solid var(--disabled);
+  display: flex;
+  align-items: center;
+}
+.accordionWrapper {
+  position: relative;
+}
+
+.accIcon {
+  color: var(--disabled);
+}

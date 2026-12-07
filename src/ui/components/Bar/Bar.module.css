@@ -1,0 +1,73 @@
+@import '../../../App.css';
+
+.barContent {
+  background-color: var(--primary);
+  font-size: var(--largeSize);
+  position: fixed;
+  top: 0;
+
+  width: 40vw;
+  min-height: 100vh;
+  z-index: 2001;
+}
+.bar {
+  background-color: #1116;
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  transition: 0.5s;
+  z-index: 2000;
+}
+.active {
+  opacity: 1;
+  pointer-events: all;
+}
+.icon {
+  color: var(--baground);
+}
+.tabs {
+  width: 400px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 2000;
+}
+.tab {
+  cursor: pointer;
+  font-weight: var(--largeWeight);
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  background-color: var(--primary);
+  color: var(--baground);
+}
+.tabNotActive {
+  cursor: pointer;
+  font-weight: var(--largeWeight);
+  text-decoration: none;
+  background-color: var(--primary);
+  color: var(--baground);
+}
+.categories {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+.category {
+  font-size: var(--largeSize);
+  margin-bottom: 10px;
+  margin-left: 20px;
+  text-align: start;
+  cursor: pointer;
+}
+.categoryItem {
+  font-size: var(--largeSize);
+  margin-bottom: 10px;
+  text-align: start;
+  cursor: pointer;
+}
+.title {
+  font-size: var(--titleSize);
+}

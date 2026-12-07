@@ -1,0 +1,57 @@
+:root {
+  --nonPprimaryColor: #d31e1a;
+  --primary: #ffffff;
+  --disabled: #dfd9d9;
+  --baground: #000000;
+
+  --standartSize: 14px;
+  --largeSize: 16px;
+
+  --standartWeighn: 400;
+  --largeWeight: 500;
+
+  --headerHeight: 60px;
+}
+
+.select {
+  position: relative;
+  display: block;
+}
+.select__head {
+  background-color: var(--primary);
+  height: 40px;
+  padding: 0.1rem 1.1rem;
+  margin: 5px 5px 0px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* position: relative; */
+}
+.select__list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 40%);
+  padding: 0;
+  margin: 0;
+  padding: 0.1rem 1.1rem;
+}
+.select__item {
+  list-style-type: none;
+  padding: 0.1rem 1.1rem;
+
+  text-align: start;
+}
+.select__list .select__item:hover {
+  width: 100%;
+  background-color: var(--disabled);
+  padding: 0;
+}
+.disabled {
+  box-shadow: none;
+  pointer-events: none;
+}
+.icon {
+  color: var(--baground);
+}

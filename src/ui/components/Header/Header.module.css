@@ -1,0 +1,96 @@
+@import '../../../App.css';
+
+.bar {
+  background-color: inherit;
+  width: 100%;
+  height: var(--headerHeight);
+  display: flex;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  z-index: 1002;
+}
+
+.barContent {
+  width: 95%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  color: var(--nonPprimaryColor);
+  display: flex;
+  align-items: center;
+  position: fixed;
+  left: 50%;
+  top: 0;
+}
+.btns {
+  width: 250px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.faIcon {
+  color: var(--primary);
+}
+/* .faIcon:hover {
+  color: var(--nonPprimaryColor);
+} */
+.disabled {
+  color: var(--disabled);
+}
+.btnContent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: var(--standart);
+}
+.tabs {
+  width: 400px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.tab {
+  cursor: pointer;
+  font-weight: var(--largeWeight);
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  color: var(--primary);
+}
+.tabNotActive {
+  cursor: pointer;
+  font-weight: var(--largeWeight);
+  text-decoration: none;
+  color: var(--primary);
+}
+.white {
+  background-color: var(--primary);
+  color: var(--baground);
+}
+.border {
+  border-bottom: 1px solid var(--disabled);
+}
+@media screen and (min-width: 1600px) {
+  .delimiterWrapper {
+    left: 5%;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .delimiterWrapper {
+    left: 8%;
+  }
+}
+@media screen and (min-width: 1800px) {
+  .delimiterWrapper {
+    left: 10%;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .delimiterWrapper {
+    left: 12%;
+  }
+}

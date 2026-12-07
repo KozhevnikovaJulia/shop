@@ -1,0 +1,5 @@
+{
+  "singleQuote": true,
+  "printWidth": 1020,
+  "arrowParens": "avoid"
+}

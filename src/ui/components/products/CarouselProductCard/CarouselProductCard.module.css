@@ -1,0 +1,21 @@
+@import '../../../../App.css';
+
+.card {
+  width: 350px;
+  height: 555px;
+  cursor: pointer;
+}
+.productImg {
+  object-fit: cover;
+  width: 350px;
+  height: 480px;
+}
+.productInfo {
+  text-align: start;
+}
+.faIcon {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  color: var(--primary);
+}

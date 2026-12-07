@@ -1,0 +1,12 @@
+@import '../../../../App.css';
+
+.card {
+  width: 350px;
+  height: 480px;
+  cursor: pointer;
+}
+.productImg {
+  width: 350px;
+  height: 480px;
+  object-fit: cover;
+}

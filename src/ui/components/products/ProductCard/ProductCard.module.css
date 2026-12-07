@@ -1,0 +1,15 @@
+@import '../../../../App.css';
+
+.faIcon {
+  color: var(--primary);
+}
+.btnContent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: var(--standart);
+}
+.wrapper {
+  width: 80%;
+  background-color: aqua;
+}

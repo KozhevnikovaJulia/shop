@@ -1,0 +1,96 @@
+@import '../../../App.css';
+
+.wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.content {
+  width: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.faIcon {
+  color: var(--primary);
+}
+.btnContent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--largeSize);
+  background-color: var(--nonPprimaryColor);
+  width: 400px;
+  height: 60px;
+}
+
+.photos {
+  display: flex;
+  flex-direction: column;
+}
+
+.mainImg {
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.otherPhotos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 100%;
+}
+.info {
+  width: 38%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.title {
+  font-size: var(--titleSize);
+  margin-bottom: 10px;
+}
+.greyText {
+  color: var(--disabled);
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.color,
+.btn,
+.accordions {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.btn {
+  margin-left: -5px;
+}
+.price {
+  font-size: var(--bigSize);
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.size {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.sizeItem {
+  border: 1px solid var(--disabled);
+  padding: 10px;
+}
+.care {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.careIcon {
+  color: var(--disabled);
+  margin-right: 10px;
+}

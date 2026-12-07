@@ -1,0 +1,33 @@
+@import '../../../App.css';
+
+.sliderWrap {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+.bigImgWrap {
+  position: relative;
+  cursor: pointer;
+}
+.bigImg {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+.textBtn {
+  color: var(--primary);
+  font-size: 4rem;
+  font-weight: var(--largeWeight);
+  position: absolute;
+  top: 45%;
+  right: 40%;
+  z-index: 1000;
+}
+.textBtnNext {
+  color: var(--primary);
+  font-size: 4rem;
+  font-weight: var(--largeWeight);
+  position: absolute;
+  top: 45%;
+  right: 30%;
+  z-index: 1000;
+}

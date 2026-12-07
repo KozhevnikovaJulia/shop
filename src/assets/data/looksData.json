@@ -1,0 +1,181 @@
+[
+  {
+    "tab": "women",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/9535_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/bf5/94_130_6bf9/190075180299.jpg", "price": 999, "name": "Рубашка с длинным рукавом", "sku": "OWNS01156BO02-26" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/478/94_130_7534/187656350299.jpg", "price": 999, "name": "Шорты из модала с эластичным поясом", "sku": "OWNP01116BO02-26" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/967/94_130_0310/180438430299.jpg", "price": 1999, "name": "Плетеная сумка", "sku": "OWAG01326BO02-26" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/396/94_130_90e2/186591010299.jpg", "price": 399, "name": "Кулон в морском стиле", "sku": "OWAG01323BO02-S0" }
+    ]
+  },
+  {
+    "tab": "women",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/186059310299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/098/94_130_c74a/185770530299.jpg", "price": 1999, "name": "Длинное кимоно на кулиске по поясу", "sku": "OWNB01092BO02-T0" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/964/94_130_e665/186059420299.jpg", "price": 1999, "name": "Широкие брюки с эластичным поясом", "sku": "OWNP01122BO02-T0" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/107/94_130_59a2/187002250299.jpg", "price": 599, "name": "Прозрачная майка комфортного кроя", "sku": "OWNT01256BO02-T0" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/56c/94_130_273b/184684880299.jpg", "price": 599, "name": "Шлепки", "sku": "OWFZ01070BO02-T1" }
+    ]
+  },
+  {
+    "tab": "women",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/186020400299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/65b/94_130_9afe/186020400299.jpg", "price": 1999, "name": "Шорты с ремнем", "sku": "OWNP01118BO02-T4" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/8fd/94_130_1a6c/186021150299.jpg", "price": 2999, "name": "Льняная рубашка с длинным рукавом", "sku": "OWNS01174BO02-R6" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/3e4/94_130_7751/186021480299.jpg", "price": 599, "name": "Прозрачная майка комфортного кроя", "sku": "OWNT01256BO02-T9" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/bf3/94_130_80d7/182867330299.jpg", "price": 2999, "name": "Босоножки из натуральной замши на каблуке", "sku": "OWFZ01048BO02-26" }
+    ]
+  },
+  {
+    "tab": "women",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/188372240299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/e09/94_130_ce75/188372220299.jpg", "price": 1999, "name": "Сатиновая блузка без рукава", "sku": "OWNS01173CO02-22" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/545/94_130_6f44/188371800299.jpg", "price": 2999, "name": "Атласные прямые брюки с эластичным поясом", "sku": "OWNP01127CO02-22" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/5fb/94_130_1b8c/187235540299.jpg", "price": 2999, "name": "Плетёная сумка", "sku": "OWAG01251BO02-T9" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/cda/94_130_cb42/186269640299.jpg", "price": 599, "name": "Серьги-пусеты", "sku": "OWAG01204BO02-S0" }
+    ]
+  },
+  {
+    "tab": "women",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/187656080299(1)_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/716/94_130_04d4/187656080299.jpg", "price": 1999, "name": "Джинсовый сарафан", "sku": "OWDR01002BO02-D6" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/16d/94_130_5d9d/182887710299.jpg", "price": 2999, "name": "Удлинённый кардиган из лиоцелла и шёлка", "sku": "OWNK01244BO02-T1" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/bf3/94_130_80d7/182867330299.jpg", "price": 2999, "name": "Босоножки из натуральной замши на каблуке", "sku": "OWFZ01048BO02-26" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/ba2/94_130_5144/182946010299.jpg", "price": 1599, "name": "Сумка", "sku": "OWAG01255BO02-T2" }
+    ]
+  },
+  {
+    "tab": "women",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/188371210299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/96b/94_130_ace0/188371170299.jpg", "price": 5999, "name": "Юбка миди из фантазийной ткани", "sku": "OWND01089CO02-T1" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/355/94_130_b315/188408850299.jpg", "price": 2999, "name": "Полупрозрачный лонгслив со сборками по бокам", "sku": "OWNK01278CO02-01" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/eb0/94_130_f2ab/188370630299.jpg", "price": 2999, "name": "Джинсовая куртка с жаккардовым узором", "sku": "OWDB01014CO02-T1" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/5d5/94_130_661d/188370540299.jpg", "price": 2999, "name": "Сумка с натуральными ракушками", "sku": "OWAG01353CO02-01" }
+    ]
+  },
+  {
+    "tab": "women",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/188372810299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/810/94_130_9c04/188372810299.jpg", "price": 799, "name": "Базовая футболка из хлопка", "sku": "OWNT01294CO02-22" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/407/94_130_7b10/183377370299.jpg", "price": 1599, "name": "Шорты-бермуды со складками", "sku": "OWNP01101BO02-01" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/c8e/94_130_c701/181777560299.jpg", "price": 1999, "name": "Сумка через плечо", "sku": "OWAG01238BO02-T9" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/c4a/94_130_1f12/181777580299.jpg", "price": 599, "name": "Ремень", "sku": "OWAA01032BO02-T9" }
+    ]
+  },
+  {
+    "tab": "women",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/188370630299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/eb0/94_130_f2ab/188370630299.jpg", "price": 4999, "name": "Джинсовая куртка с жаккардовым узором", "sku": "OWDB01014CO02-T1" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/f81/94_130_0aa9/188370830299.jpg", "price": 4599, "name": "Широкие джинсы в цветочный жаккард со средней посадкой", "sku": "OWDP01195CO02-T1" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/720/94_130_093a/188372560299.jpg", "price": 999, "name": "Топ из микрофибры", "sku": "OWNT01285CO02-T2" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/c4a/94_130_1f12/181777580299.jpg", "price": 599, "name": "Ремень", "sku": "OWAA01032BO02-T9" }
+    ]
+  },
+  {
+    "tab": "men",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/187373630299.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/60e/94_130_aa5b/188406380299.jpg", "price": 3999, "name": "Джинсовая рубашка", "sku": "OMDS01009CO02-D5" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/461/94_130_178b/189773050299.jpg", "price": 3599, "name": "Прямые джинсы", "sku": "OMDP01071CO02-D4" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/5f2/94_130_ff90/188407910299.jpg", "price": 1799, "name": "Футболка из хлопка средней плотности", "sku": "OMNT01230CO02-97" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/7f0/94_130_c61b/180529150299.jpg", "price": 1999, "name": "Кеды из искусственной кожи", "sku": "OMFZ01013BO02-99" }
+    ]
+  },
+  {
+    "tab": "men",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/LJ6783O02-T9(1).jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/046/94_130_6eb0/188376820299.jpg", "price": 3999, "name": "Широки брюки из лиоцелла", "sku": "OMNP01084CO02-97" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/e12/94_130_ca52/188407970299.jpg", "price": 2999, "name": "Футболка из хлопка средней плотности", "sku": "OMNT01230CO02-P2" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/a49/94_130_5736/180529350299.jpg", "price": 1799, "name": "Лоферы из искусственной замши", "sku": "" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/da0/94_130_d5f8/189601370299.jpg", "price": 799, "name": "Ремень", "sku": "MAA10HO02-99" }
+    ]
+  },
+  {
+    "tab": "kids",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/187382480299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/572/94_130_76b4/190076570299.jpg", "price": 999, "name": "Футболка с принтом для девочек", "sku": "OGKT01080BO02-T9" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/b7d/94_130_a982/186763000299.jpg", "price": 999, "name": "Широкие джинсы для девочек", "sku": "OGKP01037BO02-30" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/239/94_130_a4a2/181138280299.jpg", "price": 999, "name": "Кеды из искусственной замши для девочек", "sku": "OGFZ01006BO02-R7" }
+    ]
+  },
+  {
+    "tab": "kids",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/186641070299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/5c9/94_130_59ea/189819020299.jpg", "price": 999, "name": "Рубашка из жатой ткани для мальчиков", "sku": "OGKS01017BO02-D6" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/22a/94_130_f4c4/186641680299.jpg", "price": 599, "name": "Футболка с принтом для мальчиков", "sku": "OGKS01017BO02-D7" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/d3c/94_130_524b/178153840299.jpg", "price": 999, "name": "Джинсы Багги для мальчиков", "sku": "OGKS01017BO02-D8" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/32a/94_130_a0ec/179304100299.jpg", "price": 299, "name": "Солнцезащитные очки для мальчиков", "sku": "OGKS01017BO02-D9" }
+    ]
+  },
+  {
+    "tab": "kids",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/186763160299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/3c7/94_130_46f2/190076410299.jpg", "price": 1599, "name": "Джинсовая рубашка для девочек", "sku": "OGKS01017BO02-D10" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/897/94_130_49c1/186762960299.jpg", "price": 1599, "name": "Шорты-бермуды из денима для девочек", "sku": "OGKP01035BO02-D11" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/bfa/94_130_9882/186763290299.jpg", "price": 599, "name": "Футболка в рубчик для девочек", "sku": "OGKT01077BO02-12" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/b55/94_130_cfd6/185314280299.jpg", "price": 599, "name": "Панама с завязками для девочек", "sku": "OGKT01077BO02-30" }
+    ]
+  },
+  {
+    "tab": "kids",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/186640790299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/a92/94_130_08c6/188479810299.jpg", "price": 999, "name": "Джинсовые шорты для мальчиков", "sku": "OGKS01017BO02-20" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/be7/94_130_0df8/186641210299.jpg", "price": 399, "name": "Футболка в полоску для мальчиков", "sku": "OGKS01017BO02-89" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/846/94_130_9129/187204690299.jpg", "price": 1599, "name": "Ветровка для мальчиков", "sku": "OGKS01017BO02-D99" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/049/94_130_b94d/179304060299.jpg", "price": 299, "name": "Солнцезащитные очки для мальчиков", "sku": "OGKS01017BO02-6" }
+    ]
+  },
+  {
+    "tab": "kids",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/186667640299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/ce6/94_130_5ef0/190075890299.jpg", "price": 999, "name": "Футболка с аппликацией для девочек", "sku": "mOGKS01017BO02-D90" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/1ad/94_130_c385/186666750299.jpg", "price": 999, "name": "Юбка-баллон для девочек", "sku": "OGKS01017BO02-D91" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/164/94_130_ec9e/187853990299.jpg", "price": 1599, "name": "Ветровка для девочек", "sku": "OGKS01017BO02-D92" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/5bc/94_130_b8e9/180437460299.jpg", "price": 599, "name": "Сумка из сетки для девочек", "sku": "OGKS01017BO02-D93" }
+    ]
+  },
+  {
+    "tab": "kids",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/186671920299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/8c6/94_130_ffc9/189819060299.jpg", "price": 999, "name": "Рубашка с коротким рукавом для мальчиков", "sku": "OGKS01017BO02-D68" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/9f1/94_130_bb88/186671750299.jpg", "price": 999, "name": "Шорты в полоску для мальчиков", "sku": "OGKS01017BO02-D69" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/2d3/94_130_6cee/175793320299.jpg", "price": 1399, "name": "Футболка для мальчиков", "sku": "OGKS01017BO02-D61" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/fb1/94_130_85d2/179304070299.jpg", "price": 2999, "name": "Солнцезащитные очки для мальчиков", "sku": "OGKS01017BO02-D3" }
+    ]
+  },
+  {
+    "tab": "kids",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/186667430299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/c80/94_130_66c9/190077210299.jpg", "price": 999, "name": "Рубашка из жатого хлопка для девочек", "sku": "OGKS01017BO02-D99" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/d8e/94_130_8a22/186667080299.jpg", "price": 999, "name": "Брюки для девочек", "sku": "OGKS01017BO02-D98" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/087/94_130_5868/186667960299.jpg", "price": 399, "name": "Майка на тонких бретелях в рубчик для девочек", "sku": "OGKS01017BO02-D97" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/239/94_130_a4a2/181138280299.jpg", "price": 999, "name": "Кеды из искусственной замши для девочек", "sku": "OGKS01017BO02-D96" }
+    ]
+  },
+  {
+    "tab": "kids",
+    "src": "https://img.ostin.com/upload/content/contentgate/prod/ru_ostin/lookzones/186671420299_1.jpg",
+    "goods": [
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/1a3/94_130_10ac/189818990299.jpg", "price": 999, "name": "Вязаное поло для мальчиков", "sku": "OGKS01017BO02-D16" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/fdc/94_130_e6ed/186671500299.jpg", "price": 1599, "name": "Джинсы-парашюты для мальчиков", "sku": "OGKS01017BO02-D26" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/846/94_130_9129/187204690299.jpg", "price": 1599, "name": "Ветровка для мальчиков", "sku": "OGKS01017BO02-D36" },
+      { "src": "https://img.ostin.com/upload/mdm/media_content/resize/bb2/94_130_ad24/180437310299.jpg", "price": 599, "name": "Сумка кросс-боди для мальчиков", "sku": "OGKS01017BO02-D46" }
+    ]
+  }
+]
