@@ -1,0 +1,146 @@
+@import '../../../App.css';
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.content {
+  margin-top: var(--headerHeight);
+  min-height: calc(100vh - var(--headerHeight));
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.faIcon {
+  color: var(--baground);
+  font-weight: var(--largeWeight);
+  font-size: var(--titleSize);
+}
+.heartIcon {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  color: var(--primary);
+}
+.faIconBasket {
+  color: var(--primary);
+  font-weight: var(--largeWeight);
+  font-size: var(--titleSize);
+}
+
+.btnContent {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--titleSize);
+}
+.btnContent:hover {
+  box-shadow: inset 0 0 0 9999px rgba(0, 0, 0, 0.2);
+}
+
+.btnBasket {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--titleSize);
+  background-color: var(--nonPprimaryColor);
+  color: white;
+  width: 350px;
+  height: 60px;
+}
+
+.btnBasket:hover {
+  box-shadow: inset 0 0 0 9999px rgba(0, 0, 0, 0.2);
+}
+.btnStartShop {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--titleSize);
+  background-color: var(--btn);
+  width: 420px;
+  height: 60px;
+  color: white;
+}
+.btnStartShop:hover {
+  box-shadow: inset 0 0 0 9999px rgba(0, 0, 0, 0.2);
+}
+.logo {
+  color: var(--btn);
+  margin-right: var(--intervalHeigt);
+}
+
+.titileBlock {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: var(--intervalHeigt);
+  margin-bottom: var(--intervalHeigt);
+}
+.title {
+  font-size: var(--bigTitleSize);
+  text-align: start;
+  width: 100%;
+}
+.title2 {
+  font-size: var(--bigTitleSize);
+}
+.favorites {
+  width: 100%;
+  min-height: 300px;
+  margin-bottom: var(--intervalHeigt);
+  display: flex;
+  flex-direction: row;
+  gap: var(--intervalHeigt);
+  flex-wrap: wrap;
+}
+.card {
+  width: 350px;
+  min-height: 555px;
+  cursor: pointer;
+}
+.productImg {
+  object-fit: cover;
+  width: 350px;
+  height: 480px;
+}
+
+.productInfo {
+  text-align: start;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.heartIcon {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  color: var(--primary);
+  z-index: 1000;
+}
+.greyText {
+  color: var(--disabled);
+  margin-bottom: 10px;
+}
+.emptyFavorites {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.selectWrap {
+  margin-top: var(--intervalHeigt);
+  margin-bottom: var(--intervalHeigt);
+  padding: 10px;
+}
+.error {
+  color: var(--nonPprimaryColor);
+  border: 1px solid var(--nonPprimaryColor);
+}

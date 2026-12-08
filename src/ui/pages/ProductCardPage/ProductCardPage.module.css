@@ -76,6 +76,12 @@
   margin-top: 10px;
   margin-bottom: 10px;
 }
+.sizeWrap {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
 .size {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -87,6 +93,15 @@
 .sizeItem {
   border: 1px solid var(--disabled);
   padding: 10px;
+}
+.sizeSelect {
+  background-color: rgba(208, 208, 208, 0.244);
+}
+.error {
+  border: 1px solid var(--nonPprimaryColor);
+}
+.warn {
+  color: var(--nonPprimaryColor);
 }
 .care {
   display: flex;

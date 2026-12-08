@@ -99,6 +99,7 @@
   width: 250px;
   height: 350px;
   object-fit: cover;
+  cursor: pointer;
 }
 
 .productInfo {
@@ -144,8 +145,15 @@
 }
 .trash {
   position: absolute;
-  top: 0;
+  top: var(--intervalHeigt);
   right: var(--intervalHeigt);
+  cursor: pointer;
+}
+.like {
+  position: absolute;
+  top: var(--intervalHeigt);
+  right: calc(var(--headerHeight) * 1);
+  cursor: pointer;
 }
 .allChe {
   padding: var(--intervalHeigt);

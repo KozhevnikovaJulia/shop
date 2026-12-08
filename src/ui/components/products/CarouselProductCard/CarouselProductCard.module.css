@@ -18,4 +18,5 @@
   top: 5px;
   right: 5px;
   color: var(--primary);
+  z-index: 1000;
 }

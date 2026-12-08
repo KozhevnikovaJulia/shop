@@ -8,6 +8,7 @@ import { BasketPage } from './ui/pages/BasketPage/BasketPage';
 import { DataItemType, LooksDataItemType } from './types/types';
 import { ProductCardPage } from './ui/pages/ProductCardPage/ProductCardPage';
 import { CatalogPage } from './ui/pages/CatalogPage/CatalogPage';
+import { FavoritesPage } from './ui/pages/FavoritesPage/FavoritePage';
 
 const data = require('./assets/data/data.json');
 const looksData = require('./assets/data/looksData.json');
@@ -33,6 +34,7 @@ export const App = React.memo(() => {
         <Route path="/catalog" element={<CatalogPage />} />
         <Route path="/catalog/:tab/:category/:categoryItem" element={<CatalogPage />} />
         <Route path="/catalog/:tab/:category" element={<CatalogPage />} />
+        <Route path="/favorites" element={<FavoritesPage />} />
 
         <Route path={'*'} element={<Navigate replace to="/women" />} />
       </Routes>

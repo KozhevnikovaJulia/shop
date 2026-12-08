@@ -1,57 +1,51 @@
-:root {
-  --nonPprimaryColor: #d31e1a;
-  --primary: #ffffff;
-  --disabled: #dfd9d9;
-  --baground: #000000;
-
-  --standartSize: 14px;
-  --largeSize: 16px;
-
-  --standartWeighn: 400;
-  --largeWeight: 500;
-
-  --headerHeight: 60px;
-}
+@import '../../../../App.css';
 
 .select {
   position: relative;
   display: block;
 }
 .select__head {
-  background-color: var(--primary);
-  height: 40px;
-  padding: 0.1rem 1.1rem;
-  margin: 5px 5px 0px 5px;
+  background-color: white;
+  /* height: var(--btnHeight); */
+  /* border-bottom: 1px solid var(--border); */
   display: flex;
   align-items: center;
   justify-content: center;
-  /* position: relative; */
+  position: relative;
 }
 .select__list {
   position: absolute;
-  top: 100%;
+  top: 104%;
   left: 0;
-  border: 1px solid rgba(0, 0, 0, 0.1);
+  right: 0;
+  border: 1px solid var(--border);
   box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 40%);
-  padding: 0;
   margin: 0;
-  padding: 0.1rem 1.1rem;
-}
-.select__item {
-  list-style-type: none;
-  padding: 0.1rem 1.1rem;
-
-  text-align: start;
-}
-.select__list .select__item:hover {
-  width: 100%;
-  background-color: var(--disabled);
   padding: 0;
+  z-index: 1001;
+  background-color: white;
+  width: 100%;
+}
+.select__list .select__item {
+  width: 100%;
+  list-style-type: none;
+  margin: 0;
+  padding: 5px 8px;
+}
+.select__item:hover {
+  width: calc(100% - 16px);
+  background-color: rgba(208, 208, 208, 0.244);
 }
 .disabled {
   box-shadow: none;
   pointer-events: none;
+  color: var(--border);
 }
 .icon {
-  color: var(--baground);
+  color: var(--border);
+  position: absolute;
+  right: 0;
+}
+.placeholder {
+  color: var(--border);
 }

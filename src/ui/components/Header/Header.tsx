@@ -15,7 +15,7 @@ type PropsType = {
 export const Header = React.memo(({ tabsVisible }: PropsType) => {
   const pathName = useLocation().pathname;
   const navigate = useNavigate();
-  const { basketData } = useAppStore();
+  const { basketData, favoritesData } = useAppStore();
   const [isScrolled, setIsScrolled] = useState(false);
   const [barVisible, setBarVisible] = useState(false);
 
@@ -36,6 +36,9 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
 
   const onClickBasket = () => {
     navigate('/basket');
+  };
+  const onClickLike = () => {
+    navigate('/favorites');
   };
   const onClickTab = (name: string) => {
     navigate(`/${name}`);
@@ -96,16 +99,19 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
                 </div>
               </ImgButton>
 
-              <ImgButton isDisabled={false} onClick={() => {}}>
-                <PiHeart size={30} className={`${s.faIcon} ${isScrolled ? s.white : ''}`} />
-              </ImgButton>
+              <div className={s.imgButton}>
+                <ImgButton isDisabled={false} onClick={onClickLike}>
+                  <PiHeart size={30} className={`${s.faIcon} ${isScrolled ? s.white : ''}`} />
+                  {favoritesData.length > 0 && <span className={s.badge}>{favoritesData.length > 99 ? '99+' : favoritesData.length}</span>}
+                </ImgButton>
+              </div>
 
-              {pathName !== '/basket' && (
+              <div className={s.imgButton}>
                 <ImgButton isDisabled={false} onClick={onClickBasket}>
                   <PiHandbag size={30} className={`${s.faIcon} ${isScrolled ? s.white : ''}`} />
                   {basketData.length > 0 && <span className={s.badge}>{basketData.length > 99 ? '99+' : basketData.length}</span>}
                 </ImgButton>
-              )}
+              </div>
             </div>
           </div>
         </div>
@@ -133,16 +139,19 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
                 </div>
               </ImgButton>
 
-              <ImgButton isDisabled={false} onClick={() => {}}>
-                <PiHeart size={30} className={`${s.faIcon} ${s.white}`} />
-              </ImgButton>
+              <div className={s.imgButton}>
+                <ImgButton isDisabled={false} onClick={onClickLike}>
+                  <PiHeart size={30} className={`${s.faIcon} ${s.white}`} />
+                  {favoritesData.length > 0 && <span className={s.badge}>{favoritesData.length > 99 ? '99+' : favoritesData.length}</span>}
+                </ImgButton>
+              </div>
 
-              {pathName !== '/basket' && (
+              <div className={s.imgButton}>
                 <ImgButton isDisabled={false} onClick={onClickBasket}>
                   <PiHandbag size={30} className={`${s.faIcon} ${s.white}`} />
                   {basketData.length > 0 && <span className={s.badge}>{basketData.length > 99 ? '99+' : basketData.length}</span>}
                 </ImgButton>
-              )}
+              </div>
             </div>
           </div>
         </div>

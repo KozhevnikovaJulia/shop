@@ -2,6 +2,7 @@
   --nonPprimaryColor: #d31e1a;
   --primary: #ffffff;
   --disabled: #dfd9d9;
+  --border: #dfd9d9;
   --baground: #000000;
   --btn: #404040;
   --btnHover: #282828;
@@ -10,6 +11,7 @@
   --largeSize: 16px;
   --titleSize: 25px;
   --bigTitleSize: 30px;
+  --btnHeight: 60px;
 
   --standartWeighn: 400;
   --largeWeight: 500;
