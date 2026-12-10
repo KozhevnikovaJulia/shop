@@ -1,0 +1,138 @@
+@import '../../../App.css';
+
+.barContent {
+  background-color: var(--primary);
+  font-size: var(--largeSize);
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 30vw;
+  height: calc(100vh - 140px);
+  z-index: 2001;
+  padding: var(--intervalHeigt);
+  overflow: auto;
+}
+.bar {
+  background-color: #1116;
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  right: 0;
+  transition: 0.5s;
+  z-index: 2000;
+}
+.active {
+  opacity: 1;
+  pointer-events: all;
+}
+.icon {
+  color: var(--border);
+  position: fixed;
+  top: var(--intervalHeigt);
+  right: var(--intervalHeigt);
+}
+
+.title {
+  font-size: var(--bigTitleSize);
+  text-align: start;
+  width: 100%;
+  margin-bottom: var(--intervalHeigt);
+  margin-top: var(--intervalHeigt);
+}
+.subTitle {
+  font-size: var(--titleSize);
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.itemsRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.items {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow: hidden;
+  white-space: nowrap;
+  flex: 1 1 auto;
+  min-width: 0;
+  -webkit-mask-image: linear-gradient(to right, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to right, #000 90%, transparent 100%);
+  margin-bottom: var(--intervalHeigt);
+  margin-top: var(--intervalHeigt);
+}
+
+.itemsOpen {
+  flex-wrap: wrap;
+  overflow: visible;
+  white-space: normal;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.item {
+  border: 1px solid var(--disabled);
+  padding: 10px;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.itemSelect {
+  background-color: rgba(208, 208, 208, 0.244);
+}
+.chevron {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  cursor: pointer;
+  color: var(--border);
+}
+.closeIcon {
+  cursor: pointer;
+  color: var(--border);
+  margin-left: 10px;
+}
+.closeFilter {
+  display: flex;
+  align-items: center;
+}
+
+.btns {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 30vw;
+  padding: var(--intervalHeigt);
+  background-color: var(--primary);
+  z-index: 2002;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 40%);
+}
+
+.btnContent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--largeSize);
+  background-color: var(--nonPprimaryColor);
+  width: 200px;
+  height: 60px;
+}
+.btnContent:hover {
+  box-shadow: inset 0 0 0 9999px rgba(0, 0, 0, 0.2);
+}
+.faIcon {
+  color: var(--primary);
+}

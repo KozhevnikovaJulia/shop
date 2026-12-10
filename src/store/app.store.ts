@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
-import { BasketType, DataItemType, FavoritesType } from '../types/types';
+import { BasketType, DataItemType, DictItemType, FavoritesType, FiltersDataType } from '../types/types';
 
 type AppStateType = {
   status: string;
@@ -12,6 +12,8 @@ type AppStateType = {
   catalogTab: string;
   basketData: Array<BasketType>;
   favoritesData: Array<FavoritesType>;
+  dict: Array<DictItemType>;
+  filtersData: FiltersDataType;
 
   setStatus: (value: string) => void;
   setError: (value: string | null) => void;
@@ -22,6 +24,8 @@ type AppStateType = {
   setCatalogTab: (value: string) => void;
   setBasketData: (value: Array<BasketType>) => void;
   setFavoritesData: (value: Array<FavoritesType>) => void;
+  setDict: (value: Array<DictItemType>) => void;
+  setFiltersData: (value: FiltersDataType) => void;
 };
 
 export const useAppStore = create<AppStateType>()(
@@ -36,6 +40,14 @@ export const useAppStore = create<AppStateType>()(
       catalogTab: '/women',
       basketData: [],
       favoritesData: [],
+      dict: [],
+      filtersData: {
+        sort: 'По популярности',
+        category: [],
+        size: [],
+        color: [],
+        price: null,
+      },
 
       setStatus(value: string) {
         set({ status: value });
@@ -64,6 +76,12 @@ export const useAppStore = create<AppStateType>()(
       setFavoritesData(value: Array<FavoritesType>) {
         set({ favoritesData: value });
       },
+      setDict(value: Array<DictItemType>) {
+        set({ dict: value });
+      },
+      setFiltersData(value: FiltersDataType) {
+        set({ filtersData: value });
+      },
     }),
 
     {
@@ -79,6 +97,8 @@ export const useAppStore = create<AppStateType>()(
         catalogTab: state.catalogTab,
         basketData: state.basketData,
         favoritesData: state.favoritesData,
+        dict: state.dict,
+        filtersData: state.filtersData,
       }),
     },
   ),

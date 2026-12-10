@@ -4,22 +4,22 @@ import { PiHeart, PiHeartFill } from 'react-icons/pi';
 import { DataItemType, FavoritesType } from '../../../../types/types';
 import { useAppStore } from '../../../../store/app.store';
 import { useNavigate } from 'react-router-dom';
-import { transliterate } from '../../../../helpers/helpers';
+import { byText } from '../../../../helpers/helpers';
 
 type PropsType = {
   productObj: DataItemType;
 };
 
 export const CarouselProductCard = React.memo(({ productObj }: PropsType) => {
-  const { setProduct, setCategory, setCategoryItem, setCatalogTab, favoritesData, setFavoritesData } = useAppStore();
+  const { setProduct, setCategory, setCategoryItem, setCatalogTab, favoritesData, setFavoritesData, dict } = useAppStore();
   const [isHovered, setIsHovered] = useState(false);
   const navigate = useNavigate();
 
   const isLike = favoritesData.find(i => i.sku === productObj.sku);
 
   const onClickProduct = () => {
-    const categorySlug = transliterate(productObj.category);
-    const categoryItemSlug = transliterate(productObj.categoryItem);
+    const categorySlug = byText(dict, productObj.category);
+    const categoryItemSlug = byText(dict, productObj.categoryItem);
 
     setProduct(productObj);
     navigate(`/product/${categorySlug}/${categoryItemSlug}`);

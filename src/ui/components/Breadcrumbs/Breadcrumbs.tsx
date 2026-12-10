@@ -2,11 +2,12 @@ import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import s from './Breadcrumbs.module.css';
 import { useAppStore } from '../../../store/app.store';
-import { transliterate } from '../../../helpers/helpers';
+import { byText } from '../../../helpers/helpers';
 
 type BreadcrumbItem = {
   label: string;
   path: string;
+  onClick?: () => void;
 };
 
 type PropsType = {
@@ -25,7 +26,7 @@ const routeLabels: { [key: string]: string } = {
 
 export const Breadcrumbs = ({ productName }: PropsType) => {
   const location = useLocation();
-  const { catalogTab, category, categoryItem } = useAppStore();
+  const { catalogTab, category, categoryItem, dict, setCategoryItem, setCategory } = useAppStore();
 
   const items: BreadcrumbItem[] = [];
 
@@ -42,8 +43,8 @@ export const Breadcrumbs = ({ productName }: PropsType) => {
   // 4. Если есть категория и подкатегория - строим полный путь
   if (category && categoryItem) {
     // Транслитерируем названия для URL
-    const categorySlug = transliterate(category);
-    const categoryItemSlug = transliterate(categoryItem);
+    const categorySlug = byText(dict, category);
+    const categoryItemSlug = byText(dict, categoryItem);
 
     // Полный путь: /catalog/muzhchiny/odezhda/bryuki
     const fullPath = `/catalog/${basePath.replace('/', '')}/${categorySlug}/${categoryItemSlug}`;
@@ -61,10 +62,13 @@ export const Breadcrumbs = ({ productName }: PropsType) => {
     });
   } else if (category) {
     // Только категория
-    const categorySlug = transliterate(category);
+    const categorySlug = byText(dict, category);
     items.push({
       label: category,
       path: `/catalog/${basePath.replace('/', '')}/${categorySlug}`,
+      onClick: () => {
+        setCategoryItem('');
+      },
     });
   }
 
@@ -88,7 +92,7 @@ const BreadcrumbsList = ({ items }: { items: BreadcrumbItem[] }) => {
           return (
             <li key={item.path + item.label} className={s.item}>
               <>
-                <Link to={item.path} className={s.link}>
+                <Link to={item.path} className={s.link} onClick={item.onClick}>
                   {item.label}
                 </Link>
                 {!isLast && <span className={s.separator}>/</span>}

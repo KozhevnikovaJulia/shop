@@ -4,7 +4,7 @@ import { IoMdClose } from 'react-icons/io';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { DataItemType } from '../../../types/types';
 import { useAppStore } from '../../../store/app.store';
-import { transliterate } from '../../../helpers/helpers';
+import { byText } from '../../../helpers/helpers';
 const category = require('../../../assets/data/category.json');
 
 type PropsType = {
@@ -14,7 +14,7 @@ type PropsType = {
 
 export const Bar = React.memo(({ barVisible, setBarVisible }: PropsType) => {
   const pathName = useLocation().pathname;
-  const { setCategory, setCategoryItem, catalogTab, setCatalogTab } = useAppStore();
+  const { setCategory, setCategoryItem, catalogTab, setCatalogTab, dict } = useAppStore();
   const navigate = useNavigate();
 
   const onClickCloseBar = () => {
@@ -49,7 +49,8 @@ export const Bar = React.memo(({ barVisible, setBarVisible }: PropsType) => {
 
   const onClickCategory = (category: string) => {
     const tab = catalogTab?.replace('/', '') || 'women';
-    const categorySlug = transliterate(category);
+    const categorySlug = byText(dict, category);
+
     navigate(`/catalog/${tab}/${categorySlug}`);
     setCategory(category);
     setCategoryItem('');
@@ -58,8 +59,8 @@ export const Bar = React.memo(({ barVisible, setBarVisible }: PropsType) => {
 
   const onClickCategoryItem = (category: string, categoryItem: string) => {
     const tab = catalogTab?.replace('/', '') || 'women';
-    const categorySlug = transliterate(category);
-    const categoryItemSlug = transliterate(categoryItem);
+    const categorySlug = byText(dict, category);
+    const categoryItemSlug = byText(dict, categoryItem);
 
     // Переход с правильными параметрами
     navigate(`/catalog/${tab}/${categorySlug}/${categoryItemSlug}`);
@@ -78,7 +79,7 @@ export const Bar = React.memo(({ barVisible, setBarVisible }: PropsType) => {
     <div className={barVisible ? s.bar + ' ' + s.active : s.bar} onClick={handleOverlayClick}>
       <div className={s.barContent} onClick={handleContentClick}>
         <div className={s.tabs}>
-          <IoMdClose size={50} className={s.icon} onClick={onClickCloseBar} />
+          <IoMdClose size={30} className={s.icon} onClick={onClickCloseBar} />
           <div
             className={`${catalogTab === '/women' ? s.tab : s.tabNotActive} `}
             onClick={() => {

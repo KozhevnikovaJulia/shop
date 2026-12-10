@@ -1,0 +1,81 @@
+@import '../../../../App.css';
+
+.wrapper {
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.values {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--largeSize, 16px);
+}
+
+.slider {
+  position: relative;
+  height: 28px;
+}
+
+.track {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 4px;
+  transform: translateY(-50%);
+  background: var(--disabled, #ddd);
+  border-radius: 2px;
+}
+
+.trackFill {
+  position: absolute;
+  top: 50%;
+  height: 4px;
+  transform: translateY(-50%);
+  background: var(--primary, #111);
+  border-radius: 2px;
+}
+
+/* оба инпута накладываются друг на друга */
+.thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: transparent;
+  pointer-events: none; /* клики — только по бегункам */
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.thumb::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: all;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--primary, #111);
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+.thumb::-moz-range-thumb {
+  pointer-events: all;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--primary, #111);
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+.thumb::-moz-range-track {
+  background: transparent;
+}

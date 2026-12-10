@@ -10,11 +10,11 @@ import { PiHeart, PiHeartFill } from 'react-icons/pi';
 import { useAppStore } from '../../../store/app.store';
 import { BasketType, FavoritesType } from '../../../types/types';
 import { Checkbox } from '../../components/common/Checkbox/Checkbox';
-import { transliterate } from '../../../helpers/helpers';
+import { byText } from '../../../helpers/helpers';
 
 export const BasketPage = React.memo(() => {
   const navigate = useNavigate();
-  const { basketData, setBasketData, setProduct, setCategory, setCategoryItem, setCatalogTab, favoritesData, setFavoritesData } = useAppStore();
+  const { basketData, setBasketData, setProduct, setCategory, setCategoryItem, setCatalogTab, favoritesData, setFavoritesData, dict } = useAppStore();
   const [allSelect, setAllSelect] = useState(true);
 
   const onClickBackShop = () => {
@@ -71,8 +71,8 @@ export const BasketPage = React.memo(() => {
     navigate('/women');
   };
   const onClickProduct = (productObj: BasketType) => {
-    const categorySlug = transliterate(productObj.category);
-    const categoryItemSlug = transliterate(productObj.categoryItem);
+    const categorySlug = byText(dict, productObj.category);
+    const categoryItemSlug = byText(dict, productObj.categoryItem);
 
     setProduct(productObj);
     navigate(`/product/${categorySlug}/${categoryItemSlug}`);

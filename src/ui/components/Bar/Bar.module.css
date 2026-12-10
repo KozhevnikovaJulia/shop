@@ -9,6 +9,7 @@
   width: 40vw;
   min-height: 100vh;
   z-index: 2001;
+  padding: var(--intervalHeigt);
 }
 .bar {
   background-color: #1116;
@@ -25,15 +26,19 @@
   pointer-events: all;
 }
 .icon {
-  color: var(--baground);
+  color: var(--border);
+  position: fixed;
+  top: var(--intervalHeigt);
+  left: var(--intervalHeigt);
 }
 .tabs {
-  width: 400px;
+  width: 100%;
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   z-index: 2000;
+  margin-bottom: var(--intervalHeigt);
 }
 .tab {
   cursor: pointer;
@@ -42,6 +47,7 @@
   text-underline-offset: 10px;
   background-color: var(--primary);
   color: var(--baground);
+  margin-right: var(--intervalHeigt);
 }
 .tabNotActive {
   cursor: pointer;
@@ -49,6 +55,7 @@
   text-decoration: none;
   background-color: var(--primary);
   color: var(--baground);
+  margin-right: var(--intervalHeigt);
 }
 .categories {
   display: flex;
@@ -57,8 +64,6 @@
 }
 .category {
   font-size: var(--largeSize);
-  margin-bottom: 10px;
-  margin-left: 20px;
   text-align: start;
   cursor: pointer;
 }

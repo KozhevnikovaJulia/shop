@@ -18,7 +18,6 @@ export const Select = React.memo(({ items, value, onChange, name, width, isDisab
   const onClickSelect = () => {
     setSelectListVisible(!selectListVisible);
   };
-  console.log(selectedCategories);
   useEffect(() => {
     setSelectedCategories(value);
   }, [value]);

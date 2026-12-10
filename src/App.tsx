@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import './App.css';
 import { WomenPage } from './ui/pages/WomenPage/WomenPage';
 import { KidsPage } from './ui/pages/KidsPage/KidsPage';
@@ -9,11 +9,14 @@ import { DataItemType, LooksDataItemType } from './types/types';
 import { ProductCardPage } from './ui/pages/ProductCardPage/ProductCardPage';
 import { CatalogPage } from './ui/pages/CatalogPage/CatalogPage';
 import { FavoritesPage } from './ui/pages/FavoritesPage/FavoritePage';
+import { buildCategoriesDictionary } from './helpers/helpers';
+import { useAppStore } from './store/app.store';
 
 const data = require('./assets/data/data.json');
 const looksData = require('./assets/data/looksData.json');
 
 export const App = React.memo(() => {
+  const { setDict } = useAppStore();
   const dataMen = Array.isArray(data) ? data.filter((i: DataItemType) => i.tab === 'men').slice(0, 9) : [];
   const dataWomen = Array.isArray(data) ? data.filter((i: DataItemType) => i.tab === 'women').slice(0, 9) : [];
   const dataKids = Array.isArray(data) ? data.filter((i: DataItemType) => i.tab === 'kids').slice(0, 9) : [];
@@ -21,6 +24,11 @@ export const App = React.memo(() => {
   const looksDataMen = Array.isArray(looksData) ? looksData.filter((i: LooksDataItemType) => i.tab === 'men') : [];
   const looksDataWomen = Array.isArray(looksData) ? looksData.filter((i: LooksDataItemType) => i.tab === 'women') : [];
   const looksDataKids = Array.isArray(looksData) ? looksData.filter((i: LooksDataItemType) => i.tab === 'kids') : [];
+
+  useEffect(() => {
+    const dict = buildCategoriesDictionary(data);
+    setDict(dict);
+  }, []);
 
   return (
     <div className="App">

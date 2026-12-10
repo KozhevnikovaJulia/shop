@@ -1,3 +1,5 @@
+import { categoryData } from '../assets/data/data';
+
 export type DataItemType = {
   src2?: string;
   src: string;
@@ -68,4 +70,26 @@ export type FavoritesType = {
   otherPhotos: Array<OtherPhotos>;
   category: string;
   categoryItem: string;
+};
+export type DictItemType = { text: string; slug: string };
+export type CategoryObj = {
+  [key: string]: string[];
+};
+export type TabKey = keyof typeof categoryData;
+export type CategoryKey = keyof (typeof categoryData)[TabKey];
+
+// export type PriceRange = {
+//   from: number;
+//   to: number;
+// };
+
+export type FiltersDataType = {
+  sort: string;
+  category: string[];
+  size: string[];
+  color: string[];
+  price: { from: number; to: number } | null;
+};
+export type DraftFilters = Omit<FiltersDataType, 'price'> & {
+  price: { from: number; to: number };
 };
