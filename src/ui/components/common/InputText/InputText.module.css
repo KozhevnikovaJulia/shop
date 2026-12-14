@@ -1,0 +1,32 @@
+@import '../../../../App.css';
+
+input[type='text'],
+input[type='password'] {
+  display: block;
+  font-size: var(--sizeStandart);
+  font-weight: var(--weightText);
+  line-height: 100%;
+  color: var(--text);
+  background-clip: padding-box;
+  border: none;
+  border-bottom: 2px solid var(--border);
+  height: 30px;
+  text-align: start;
+  word-wrap: break-word;
+  text-indent: 15px;
+  position: relative;
+}
+
+input[type='text']:focus,
+input[type='password']:focus {
+  color: var(--text);
+  outline: 0;
+  text-align: start;
+  text-indent: 15px;
+}
+
+input[type='text']:placeholder,
+input[type='password']:placeholder {
+  font-family: Tahoma;
+  color: var(--textGrey);
+}

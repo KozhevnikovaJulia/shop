@@ -1,0 +1,53 @@
+@import '../../../App.css';
+
+.bar {
+  background-color: #1116;
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  right: 0;
+  transition: 0.5s;
+  z-index: 2000;
+}
+.barContent {
+  background-color: var(--primary);
+  font-size: var(--largeSize);
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100vw;
+  height: 60vh;
+  z-index: 2001;
+  padding: var(--intervalHeigt);
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+}
+.active {
+  opacity: 1;
+  pointer-events: all;
+}
+.icon {
+  color: var(--border);
+  position: fixed;
+  top: var(--intervalHeigt);
+  right: var(--intervalHeigt);
+}
+.faIcon {
+  color: var(--border);
+  position: fixed;
+  top: var(--intervalHeigt);
+  left: var(--intervalHeigt);
+}
+.filterBlock {
+  width: 90%;
+  margin-left: 50px;
+}
+.resultBlock {
+  display: flex;
+  flex-direction: row;
+  gap: var(--intervalHeigt);
+  flex-wrap: wrap;
+  margin-top: var(--intervalHeigt);
+}

@@ -8,9 +8,13 @@ import { byText } from '../../../../helpers/helpers';
 
 type PropsType = {
   productObj: DataItemType;
+  widthImg?: string;
+  heightImg?: string;
+  widthCard?: string;
+  heightCard?: string;
 };
 
-export const CarouselProductCard = React.memo(({ productObj }: PropsType) => {
+export const CarouselProductCard = React.memo(({ productObj, widthImg, heightImg, widthCard, heightCard }: PropsType) => {
   const { setProduct, setCategory, setCategoryItem, setCatalogTab, favoritesData, setFavoritesData, dict } = useAppStore();
   const [isHovered, setIsHovered] = useState(false);
   const navigate = useNavigate();
@@ -61,9 +65,9 @@ export const CarouselProductCard = React.memo(({ productObj }: PropsType) => {
     setFavoritesData(favoritesDataCopy);
   };
   return (
-    <div className={s.card} onMouseEnter={() => setIsHovered(true)} onMouseLeave={() => setIsHovered(false)} onClick={onClickProduct}>
+    <div className={s.card} onMouseEnter={() => setIsHovered(true)} onMouseLeave={() => setIsHovered(false)} onClick={onClickProduct} style={{ width: widthCard, height: heightCard }}>
       <div style={{ position: 'relative' }}>
-        <img className={s.productImg} src={isHovered ? productObj.src2 : productObj.src} alt={productObj.name}></img>
+        <img className={s.productImg} src={isHovered ? productObj.src2 : productObj.src} alt={productObj.name} style={{ width: widthImg, height: heightImg }}></img>
         {isLike ? <PiHeartFill size={30} className={s.faIcon} onClick={onClickDelFromFavorites} /> : <PiHeart size={30} className={s.faIcon} onClick={onClickAddFavorites} />}
       </div>
 

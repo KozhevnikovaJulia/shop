@@ -7,6 +7,7 @@ import { FaShopify } from 'react-icons/fa';
 import { ImgButton } from '../common/ImgButton/ImgButton';
 import { Bar } from '../Bar/Bar';
 import { useAppStore } from '../../../store/app.store';
+import { BarSearch } from '../BarSearch/BarSearch';
 
 type PropsType = {
   tabsVisible?: boolean;
@@ -18,6 +19,7 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
   const { basketData, favoritesData } = useAppStore();
   const [isScrolled, setIsScrolled] = useState(false);
   const [barVisible, setBarVisible] = useState(false);
+  const [barSearchVisible, setBarSearchVisible] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -46,7 +48,9 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
   const onClickBurger = () => {
     setBarVisible(true);
   };
-
+  const onClickSearh = () => {
+    setBarSearchVisible(true);
+  };
   const findHeaderView = () => {
     if (barVisible) {
       return <Bar barVisible={barVisible} setBarVisible={setBarVisible} />;
@@ -88,7 +92,7 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
               <FaShopify size={60} className={s.logo} />
             </div>
             <div className={s.btns}>
-              <ImgButton isDisabled={false} onClick={() => {}}>
+              <ImgButton isDisabled={false} onClick={onClickSearh}>
                 <PiMagnifyingGlass size={30} className={`${s.faIcon} ${isScrolled ? s.white : ''}`} />
               </ImgButton>
 
@@ -128,7 +132,7 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
               <FaShopify size={60} className={s.logo} />
             </div>
             <div className={s.btns}>
-              <ImgButton isDisabled={false} onClick={() => {}}>
+              <ImgButton isDisabled={false} onClick={onClickSearh}>
                 <PiMagnifyingGlass size={30} className={`${s.faIcon} ${s.white}`} />
               </ImgButton>
 
@@ -159,5 +163,10 @@ export const Header = React.memo(({ tabsVisible }: PropsType) => {
     }
   };
 
-  return <>{findHeaderView()}</>;
+  return (
+    <>
+      {findHeaderView()}
+      {barSearchVisible && <BarSearch barVisible={barSearchVisible} setBarVisible={setBarSearchVisible} />}
+    </>
+  );
 });

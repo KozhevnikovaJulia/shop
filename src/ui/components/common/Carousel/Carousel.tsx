@@ -9,9 +9,10 @@ import { CarouselProductCard } from '../../products/CarouselProductCard/Carousel
 type PropsType = {
   data: Array<any>;
   isLooks?: boolean;
+  isSearchBlock?: boolean;
 };
 
-export const Carousel = ({ data, isLooks }: PropsType) => {
+export const Carousel = ({ data, isLooks, isSearchBlock }: PropsType) => {
   const [activeSlideIndex, setActiveSlideIndex] = useState(0);
 
   return (
@@ -58,7 +59,7 @@ export const Carousel = ({ data, isLooks }: PropsType) => {
         easing="linear"
       >
         {data.map(i => {
-          return <div>{isLooks ? <CarouselLookCard productObj={i} /> : <CarouselProductCard productObj={i} />}</div>;
+          return <div> {isSearchBlock ? <CarouselProductCard productObj={i} widthImg={'200px'} heightImg={'280px'} widthCard={'200px'} heightCard={'355px'} /> : isLooks ? <CarouselLookCard productObj={i} /> : <CarouselProductCard productObj={i} />}</div>;
         })}
       </ReactSimplyCarousel>
     </div>
