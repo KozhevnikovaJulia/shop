@@ -5,6 +5,7 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { DataItemType } from '../../../types/types';
 import { useAppStore } from '../../../store/app.store';
 import { byText } from '../../../helpers/helpers';
+import { useMediaQuery } from '../../../hooks/useMediaQuery';
 const category = require('../../../assets/data/category.json');
 
 type PropsType = {
@@ -16,6 +17,8 @@ export const Bar = React.memo(({ barVisible, setBarVisible }: PropsType) => {
   const pathName = useLocation().pathname;
   const { setCategory, setCategoryItem, catalogTab, setCatalogTab, dict } = useAppStore();
   const navigate = useNavigate();
+
+  const isMobile = useMediaQuery('(max-width: 800px)');
 
   const onClickCloseBar = () => {
     setBarVisible(false);
@@ -79,7 +82,8 @@ export const Bar = React.memo(({ barVisible, setBarVisible }: PropsType) => {
     <div className={barVisible ? s.bar + ' ' + s.active : s.bar} onClick={handleOverlayClick}>
       <div className={s.barContent} onClick={handleContentClick}>
         <div className={s.tabs}>
-          <IoMdClose size={30} className={s.icon} onClick={onClickCloseBar} />
+          {!isMobile && <IoMdClose size={30} className={s.icon} onClick={onClickCloseBar} />}
+
           <div
             className={`${catalogTab === '/women' ? s.tab : s.tabNotActive} `}
             onClick={() => {

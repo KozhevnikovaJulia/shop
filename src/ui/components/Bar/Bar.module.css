@@ -5,7 +5,7 @@
   font-size: var(--largeSize);
   position: fixed;
   top: 0;
-
+  left: 0;
   width: 40vw;
   min-height: 100vh;
   z-index: 2001;
@@ -75,4 +75,19 @@
 }
 .title {
   font-size: var(--titleSize);
+}
+
+@media screen and (max-width: 800px) {
+  .barContent {
+    width: 100%;
+    top: var(--headerHeight);
+    min-height: calc(100vh - var(--headerHeight));
+  }
+  .icon {
+    color: var(--baground);
+    position: fixed;
+    top: var(--intervalHeigt);
+    left: var(--intervalHeigt);
+    z-index: 20030;
+  }
 }

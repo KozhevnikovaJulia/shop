@@ -25,12 +25,22 @@
   left: 50%;
   top: 0;
 }
+.logoMobile {
+  color: var(--primary);
+  margin-left: var(--intervalHeigt);
+}
 .btns {
   width: 250px;
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
+}
+.btnsMobile {
+  width: 250px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
 }
 .faIcon {
   color: var(--primary);
@@ -99,24 +109,8 @@
   pointer-events: none;
   z-index: 2;
 }
-
-@media screen and (min-width: 1600px) {
-  .delimiterWrapper {
-    left: 5%;
-  }
-}
-@media screen and (min-width: 1700px) {
-  .delimiterWrapper {
-    left: 8%;
-  }
-}
-@media screen and (min-width: 1800px) {
-  .delimiterWrapper {
-    left: 10%;
-  }
-}
-@media screen and (min-width: 1900px) {
-  .delimiterWrapper {
-    left: 12%;
+@media screen and (max-width: 800px) {
+  .bar {
+    z-index: 2001;
   }
 }

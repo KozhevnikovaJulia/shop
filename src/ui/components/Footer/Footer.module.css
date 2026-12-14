@@ -15,6 +15,7 @@
   flex-direction: row;
   justify-content: space-between;
   align-items: start;
+  flex-wrap: wrap;
 }
 .linksBlock {
   display: flex;
@@ -50,4 +51,12 @@
 }
 .icon {
   color: var(--disabled);
+}
+@media screen and (max-width: 800px) {
+  .linksBlock {
+    width: 100%;
+  }
+  .footerIcons {
+    justify-content: center;
+  }
 }
