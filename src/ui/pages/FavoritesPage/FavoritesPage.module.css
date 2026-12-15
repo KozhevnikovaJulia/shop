@@ -147,4 +147,7 @@
   .emptyFavorites {
     justify-content: center;
   }
+  .favorites {
+    justify-content: center;
+  }
 }

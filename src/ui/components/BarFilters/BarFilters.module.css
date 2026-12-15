@@ -137,14 +137,29 @@
 .faIcon {
   color: var(--primary);
 }
-@media screen and (max-width: 1200px) {
+@media screen and (max-width: 1400px) {
+  .btnContent {
+    width: 150px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .btnContent {
+    width: 120px;
+  }
+}
+
+@media screen and (max-width: 800px) {
   .barContent {
     width: calc(100% - var(--intervalHeigt) * 2);
+    height: calc(100vh - 240px);
   }
   .btns {
+    flex-direction: column;
     width: calc(100% - var(--intervalHeigt) * 2);
   }
   .btnContent {
     width: 100%;
+    margin-bottom: var(--intervalHeigt);
   }
 }

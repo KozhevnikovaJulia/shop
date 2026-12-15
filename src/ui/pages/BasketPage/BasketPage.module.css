@@ -211,7 +211,17 @@
   background: var(--disabled);
   pointer-events: none;
 }
+
+@media screen and (max-width: 1200px) {
+  .productTitle {
+    width: 50%;
+  }
+}
 @media screen and (max-width: 800px) {
+  .content {
+    width: 90%;
+  }
+
   .emptyBasket {
     justify-content: center;
   }
@@ -228,7 +238,7 @@
   }
   .productTitle {
     font-size: var(--largeSize);
-    width: 50%;
+    width: 40%;
     font-weight: var(--bigWeight);
   }
 
