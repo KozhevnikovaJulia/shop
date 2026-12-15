@@ -1,17 +1,5 @@
 @import '../../../App.css';
 
-.barContent {
-  background-color: var(--primary);
-  font-size: var(--largeSize);
-  position: fixed;
-  top: 0;
-  right: 0;
-  width: 30vw;
-  height: calc(100vh - 140px);
-  z-index: 2001;
-  padding: var(--intervalHeigt);
-  overflow: auto;
-}
 .bar {
   background-color: #1116;
   height: 100vh;
@@ -20,8 +8,21 @@
   top: 0;
   right: 0;
   transition: 0.5s;
-  z-index: 2000;
+  z-index: 3000;
 }
+.barContent {
+  background-color: var(--primary);
+  font-size: var(--largeSize);
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 30vw;
+  height: calc(100vh - 140px);
+  z-index: 3001;
+  padding: var(--intervalHeigt);
+  overflow: auto;
+}
+
 .active {
   opacity: 1;
   pointer-events: all;
@@ -135,4 +136,15 @@
 }
 .faIcon {
   color: var(--primary);
+}
+@media screen and (max-width: 1200px) {
+  .barContent {
+    width: calc(100% - var(--intervalHeigt) * 2);
+  }
+  .btns {
+    width: calc(100% - var(--intervalHeigt) * 2);
+  }
+  .btnContent {
+    width: 100%;
+  }
 }

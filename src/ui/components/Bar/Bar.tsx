@@ -78,6 +78,24 @@ export const Bar = React.memo(({ barVisible, setBarVisible }: PropsType) => {
     }
   }, [pathName, setCatalogTab]);
 
+  // useEffect(() => {
+  //   if (!barVisible) return;
+
+  //   const scrollBarWidth = window.innerWidth - document.documentElement.clientWidth;
+  //   const prevOverflow = document.body.style.overflow;
+  //   const prevPaddingRight = document.body.style.paddingRight;
+
+  //   document.body.style.overflow = 'hidden';
+  //   if (scrollBarWidth > 0) {
+  //     document.body.style.paddingRight = `${scrollBarWidth}px`;
+  //   }
+
+  //   return () => {
+  //     document.body.style.overflow = prevOverflow;
+  //     document.body.style.paddingRight = prevPaddingRight;
+  //   };
+  // }, [barVisible]);
+
   return (
     <div className={barVisible ? s.bar + ' ' + s.active : s.bar} onClick={handleOverlayClick}>
       <div className={s.barContent} onClick={handleContentClick}>

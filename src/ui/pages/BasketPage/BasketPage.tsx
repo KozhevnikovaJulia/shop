@@ -129,12 +129,14 @@ export const BasketPage = React.memo(() => {
       {basketData.length > 0 ? (
         <div className={s.content}>
           <div className={s.titileBlock}>
-            <div className={s.title2}>Корзина</div>
+            <div className={s.title}>Корзина</div>
 
             <ImgButton isDisabled={false} onClick={onClickBackShop}>
               <div className={s.btnContent}>
                 <HiOutlineArrowLeft size={30} className={`${s.faIcon} `} />
-                <div> Вернуться в магазин</div>
+                <div>
+                  Вернуться <br />в магазин
+                </div>
               </div>
             </ImgButton>
           </div>
@@ -172,7 +174,7 @@ export const BasketPage = React.memo(() => {
                     }}
                   ></img>
                   <div className={s.productInfo}>
-                    <div className={s.title}>{i?.name}</div>
+                    <div className={s.productTitle}>{i?.name}</div>
                     <div className={s.greyText}>{i?.sku}</div>
                     <div className={s.color}>{`ЦВЕТ: ${i.color}`}</div>
                     <div className={s.color}>{`РАЗМЕР: ${i.currentSize}`}</div>
@@ -233,6 +235,7 @@ export const BasketPage = React.memo(() => {
 
           <div className={s.bonuses}>
             <div className={s.title}>Бонусы и скидки</div>
+
             <ImgButton isDisabled={false} onClick={() => {}}>
               <div className={s.btnStartShop}>
                 <span>Применить промокод</span>

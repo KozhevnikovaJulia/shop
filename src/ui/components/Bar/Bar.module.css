@@ -1,16 +1,5 @@
 @import '../../../App.css';
 
-.barContent {
-  background-color: var(--primary);
-  font-size: var(--largeSize);
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 40vw;
-  min-height: 100vh;
-  z-index: 2001;
-  padding: var(--intervalHeigt);
-}
 .bar {
   background-color: #1116;
   height: 100vh;
@@ -20,6 +9,19 @@
   left: 0;
   transition: 0.5s;
   z-index: 2000;
+}
+.barContent {
+  background-color: var(--primary);
+  font-size: var(--largeSize);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40vw;
+  height: 100vh;
+  z-index: 2001;
+  padding: var(--intervalHeigt);
+  overflow: auto;
+  box-sizing: border-box;
 }
 .active {
   opacity: 1;
@@ -81,7 +83,7 @@
   .barContent {
     width: 100%;
     top: var(--headerHeight);
-    min-height: calc(100vh - var(--headerHeight));
+    height: calc(100vh - var(--headerHeight));
   }
   .icon {
     color: var(--baground);

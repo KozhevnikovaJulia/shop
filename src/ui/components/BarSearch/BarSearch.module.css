@@ -8,7 +8,7 @@
   top: 0;
   right: 0;
   transition: 0.5s;
-  z-index: 2000;
+  z-index: 3000;
 }
 .barContent {
   background-color: var(--primary);
@@ -18,7 +18,7 @@
   right: 0;
   width: 100vw;
   height: 60vh;
-  z-index: 2001;
+  z-index: 3001;
   padding: var(--intervalHeigt);
   overflow: auto;
   display: flex;
@@ -45,9 +45,10 @@
   margin-left: 50px;
 }
 .resultBlock {
-  display: flex;
-  flex-direction: row;
-  gap: var(--intervalHeigt);
-  flex-wrap: wrap;
   margin-top: var(--intervalHeigt);
+}
+@media screen and (max-width: 1200px) {
+  .filterBlock {
+    width: 70%;
+  }
 }

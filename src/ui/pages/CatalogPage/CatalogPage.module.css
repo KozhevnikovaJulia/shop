@@ -11,14 +11,20 @@
 }
 .products {
   width: 100%;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+
+  flex-wrap: wrap;
   gap: 20px;
+}
+.products > * {
+  flex: 0 0 calc((100% - 40px) / 3); /* 3 per row, 2 gaps of 20px */
+  box-sizing: border-box;
 }
 .settings {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  margin-bottom: var(--intervalHeigt);
 }
 .filter {
   display: flex;
@@ -36,4 +42,12 @@
   border-radius: 9px;
   background: #e53935;
   z-index: 2;
+}
+@media screen and (max-width: 1000px) {
+  .products {
+    justify-content: center;
+  }
+  .settings {
+    flex-direction: column;
+  }
 }

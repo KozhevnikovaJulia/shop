@@ -86,12 +86,15 @@ export const FavoritesPage = React.memo(() => {
       {favoritesData.length > 0 ? (
         <div className={s.content}>
           <div className={s.titileBlock}>
-            <div className={s.title2}>Избранное</div>
+            <div className={s.title}>Избранное</div>
 
             <ImgButton isDisabled={false} onClick={onClickBackShop}>
               <div className={s.btnContent}>
                 <HiOutlineArrowLeft size={30} className={`${s.faIcon} `} />
-                <div> Вернуться в магазин</div>
+                <div>
+                  Вернуться
+                  <br /> в магазин
+                </div>
               </div>
             </ImgButton>
           </div>

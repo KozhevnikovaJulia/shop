@@ -3,7 +3,7 @@ import s from './CarouselLookCard.module.css';
 import { DataItemType } from '../../../../types/types';
 
 type PropsType = {
-  productObj: DataItemType;
+  productObj: any;
 };
 
 export const CarouselLookCard = React.memo(({ productObj }: PropsType) => {

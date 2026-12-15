@@ -112,3 +112,14 @@
   color: var(--disabled);
   margin-right: 10px;
 }
+@media screen and (max-width: 800px) {
+  .content {
+    flex-direction: column;
+  }
+  .info {
+    width: 100%;
+  }
+  .btn {
+    width: 100%;
+  }
+}

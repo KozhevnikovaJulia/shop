@@ -13,11 +13,15 @@ import { TbWashDrycleanOff, TbCircleCheck } from 'react-icons/tb';
 import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
 import { Footer } from '../../components/Footer/Footer';
 import { BasketType } from '../../../types/types';
+import { useMediaQuery } from '../../../hooks/useMediaQuery';
+import { Carousel } from '../../components/common/Carousel/Carousel';
 
 export const ProductCardPage = React.memo(() => {
   const { product, basketData, setBasketData } = useAppStore();
   const [currentSize, setCurrentSize] = useState('');
   const [sizeNotSelct, setSizeNotSelect] = useState(false);
+
+  const isMobile = useMediaQuery('(max-width: 800px)');
 
   const findSizeClass = (size: string) => {
     if (sizeNotSelct) {
@@ -92,20 +96,26 @@ export const ProductCardPage = React.memo(() => {
     return () => clearTimeout(timer);
   }, [sizeNotSelct]);
   const isInBasket = basketData.find(i => i.sku === product?.sku && i.currentSize === currentSize);
+
+  const dataPhoto = product?.otherPhotos ?? [];
   return (
     <div className={s.wrapper}>
       <Header />
       <Breadcrumbs productName={product?.name} />
       <div className={s.content}>
-        <div className={s.photos}>
-          <img className={s.mainImg} src={product ? product.src : ''} alt={product ? product.name : ''}></img>
+        {isMobile ? (
+          <Carousel data={dataPhoto} isLooks />
+        ) : (
+          <div className={s.photos}>
+            <img className={s.mainImg} src={product ? product.src : ''} alt={product ? product.name : ''}></img>
 
-          <div className={s.otherPhotos}>
-            {product?.otherPhotos.map(i => {
-              return <img className={s.productImg} src={i.src} alt={''}></img>;
-            })}
+            <div className={s.otherPhotos}>
+              {product?.otherPhotos.map(i => {
+                return <img className={s.productImg} src={i.src} alt={''}></img>;
+              })}
+            </div>
           </div>
-        </div>
+        )}
 
         <div className={s.info}>
           <div className={s.title}>{product?.name}</div>

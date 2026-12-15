@@ -89,7 +89,7 @@ export const CatalogPage = React.memo(() => {
       <Breadcrumbs />
       <div className={s.content}>
         <div className={s.settings}>
-          <HorizontalSelect options={categoryItemsArr} value={currentCategoryItem} onChange={onChangeCategoryItem} width={'500px'} />
+          <HorizontalSelect options={categoryItemsArr} value={currentCategoryItem} onChange={onChangeCategoryItem} width={'100%'} />
 
           <div className={s.filter}>
             <span style={{ position: 'relative' }} onClick={onClickFilters}>

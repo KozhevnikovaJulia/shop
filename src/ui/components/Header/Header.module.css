@@ -45,9 +45,6 @@
 .faIcon {
   color: var(--primary);
 }
-/* .faIcon:hover {
-  color: var(--nonPprimaryColor);
-} */
 .disabled {
   color: var(--disabled);
 }

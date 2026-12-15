@@ -76,9 +76,6 @@
   text-align: start;
   width: 100%;
 }
-.title2 {
-  font-size: var(--bigTitleSize);
-}
 .products {
   width: 100%;
   min-height: 300px;
@@ -106,6 +103,16 @@
   display: flex;
   flex-direction: column;
   margin-left: var(--intervalHeigt);
+}
+.title {
+  font-size: var(--bigTitleSize);
+  text-align: start;
+  width: 100%;
+}
+.productTitle {
+  font-size: var(--bigTitleSize);
+  text-align: start;
+  width: 100%;
 }
 
 .greyText {
@@ -163,12 +170,16 @@
   display: flex;
   flex-direction: row;
   align-items: center;
+  flex-wrap: wrap;
 }
 .bonuses {
   width: calc(100% - 80px);
   padding: 40px;
   border: 1px solid var(--disabled);
   margin-bottom: var(--intervalHeigt);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .sum {
@@ -199,4 +210,39 @@
   height: 1px;
   background: var(--disabled);
   pointer-events: none;
+}
+@media screen and (max-width: 800px) {
+  .emptyBasket {
+    justify-content: center;
+  }
+  .btnOrder {
+    width: calc(100vw - var(--intervalHeigt) * 8);
+  }
+  .btnStartShop {
+    width: calc(100vw - var(--intervalHeigt) * 8);
+  }
+
+  .productImg {
+    width: 150px;
+    height: 250px;
+  }
+  .productTitle {
+    font-size: var(--largeSize);
+    width: 50%;
+    font-weight: var(--bigWeight);
+  }
+
+  .greyText {
+    margin-bottom: 5px;
+  }
+  .color {
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+
+  .price {
+    font-size: var(--largeSize);
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
 }
